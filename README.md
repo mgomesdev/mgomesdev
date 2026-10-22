@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://www.linkedin.com/in/matheusgomes/" target="_blank">
-    <img src="https://avatars.githubusercontent.com/u/12579898?v=4" style="border-radius: 50%;" width="130" alt="Foto Matheus Gomes" /> 
+    <img src="https://avatars.githubusercontent.com/u/191922484?v=4" style="border-radius: 50%;" width="130" alt="Foto Matheus Gomes" /> 
   </a>  
  
   <br>
